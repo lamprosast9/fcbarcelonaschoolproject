@@ -20,7 +20,7 @@
    </style>
 </head>
 
-<body style="background-color: linen;">
+<body style="background-color: #D9C8B3;">
     <header style="background-color: #004d98; display: flex; align-items: center; position: relative; top:-50px;">
 
      <A href="https://fcbarcelona.com" target="_blank" style="background-color:#004d98;">
